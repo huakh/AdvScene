@@ -1,0 +1,2154 @@
+[
+  {
+    "scene_id": "scene-0001",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 2,
+      "num_ped_crossings": 4,
+      "num_traffic_lights": 9,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 9,
+      "lane_types": {
+        "CAR": 9
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Construction, maneuver between several trucks",
+    "trajectory_length_m": 103.71539092525803,
+    "num_frames": 40,
+    "tags": [
+      "construction",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 2个路口, 4个人行横道, 9个交通灯, 9条车道 | 场景复杂度: moderate | 轨迹长度: 103.7米 | 交通状况: Construction, maneuver between several trucks",
+    "llm_description": "场景scene-0001位于singapore-onenorth地图，包含2个路口、4个人行横道、9个交通灯、9条车道。场景复杂度为moderate，轨迹长度104米。交通状况：Construction, maneuver between several trucks"
+  },
+  {
+    "scene_id": "scene-0002",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 8,
+      "num_ped_crossings": 10,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 28,
+      "lane_types": {
+        "CAR": 28
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Intersection, peds, waiting vehicle, parked motorcycle at parking lot",
+    "trajectory_length_m": 105.75995637627469,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "parking_lot",
+      "waiting",
+      "has_pedestrian",
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 8个路口, 10个人行横道, 14个交通灯, 28条车道 | 场景复杂度: complex | 轨迹长度: 105.8米 | 交通状况: Intersection, peds, waiting vehicle, parked motorcycle at parking lot",
+    "llm_description": "场景scene-0002位于singapore-onenorth地图，包含8个路口、10个人行横道、14个交通灯、28条车道。场景复杂度为complex，轨迹长度106米。交通状况：Intersection, peds, waiting vehicle, parked motorcycle at parking lot"
+  },
+  {
+    "scene_id": "scene-0004",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 8,
+      "num_ped_crossings": 10,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 31,
+      "lane_types": {
+        "CAR": 31
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Random scene, arrive at intersection, cross intersection, jaywalkers",
+    "trajectory_length_m": 145.59837006372044,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "jaywalker"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 8个路口, 10个人行横道, 14个交通灯, 31条车道 | 场景复杂度: complex | 轨迹长度: 145.6米 | 交通状况: Random scene, arrive at intersection, cross intersection, jaywalkers",
+    "llm_description": "场景scene-0004位于singapore-onenorth地图，包含8个路口、10个人行横道、14个交通灯、31条车道。场景复杂度为complex，轨迹长度146米。交通状况：Random scene, arrive at intersection, cross intersection, jaywalkers"
+  },
+  {
+    "scene_id": "scene-0005",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 2,
+      "num_ped_crossings": 12,
+      "num_traffic_lights": 21,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 9,
+      "lane_types": {
+        "CAR": 9
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Overtaken by taxi, construction site",
+    "trajectory_length_m": 87.40172632005195,
+    "num_frames": 39,
+    "tags": [
+      "construction",
+      "overtaking"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 2个路口, 12个人行横道, 21个交通灯, 9条车道 | 场景复杂度: moderate | 轨迹长度: 87.4米 | 交通状况: Overtaken by taxi, construction site",
+    "llm_description": "场景scene-0005位于singapore-onenorth地图，包含2个路口、12个人行横道、21个交通灯、9条车道。场景复杂度为moderate，轨迹长度87米。交通状况：Overtaken by taxi, construction site"
+  },
+  {
+    "scene_id": "scene-0006",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 13,
+      "lane_types": {
+        "CAR": 13
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Sitting construction worker, parked bicycle, ped walking along road, construction vehicle, worker sitting on back of van",
+    "trajectory_length_m": 99.37336175087046,
+    "num_frames": 40,
+    "tags": [
+      "construction",
+      "has_pedestrian",
+      "has_cyclist"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 3个路口, 13条车道 | 场景复杂度: moderate | 轨迹长度: 99.4米 | 交通状况: Sitting construction worker, parked bicycle, ped walking along road, construction vehicle, worker sitting on back of van",
+    "llm_description": "场景scene-0006位于singapore-onenorth地图，包含3个路口、0个人行横道、0个交通灯、13条车道。场景复杂度为moderate，轨迹长度99米。交通状况：Sitting construction worker, parked bicycle, ped walking along road, construction vehicle, worker sitting on back of van"
+  },
+  {
+    "scene_id": "scene-0007",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 6,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 25,
+      "lane_types": {
+        "CAR": 25
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Van overtaking us, peds, jaywalker, bicycle rack, turn left",
+    "trajectory_length_m": 96.85808638444142,
+    "num_frames": 39,
+    "tags": [
+      "turn_left",
+      "has_pedestrian",
+      "jaywalker",
+      "has_cyclist"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 6个路口, 6个人行横道, 14个交通灯, 25条车道 | 场景复杂度: complex | 轨迹长度: 96.9米 | 交通状况: Van overtaking us, peds, jaywalker, bicycle rack, turn left",
+    "llm_description": "场景scene-0007位于singapore-onenorth地图，包含6个路口、6个人行横道、14个交通灯、25条车道。场景复杂度为complex，轨迹长度97米。交通状况：Van overtaking us, peds, jaywalker, bicycle rack, turn left"
+  },
+  {
+    "scene_id": "scene-0008",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 1,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 12,
+      "lane_types": {
+        "CAR": 12
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Several moving pedestrians, parked cards and motorcycle",
+    "trajectory_length_m": 109.6968219081662,
+    "num_frames": 40,
+    "tags": [
+      "has_pedestrian",
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 1个人行横道, 12条车道 | 场景复杂度: complex | 轨迹长度: 109.7米 | 交通状况: Several moving pedestrians, parked cards and motorcycle",
+    "llm_description": "场景scene-0008位于singapore-onenorth地图，包含5个路口、1个人行横道、0个交通灯、12条车道。场景复杂度为complex，轨迹长度110米。交通状况：Several moving pedestrians, parked cards and motorcycle"
+  },
+  {
+    "scene_id": "scene-0009",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 8,
+      "num_ped_crossings": 1,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 22,
+      "lane_types": {
+        "CAR": 22
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Peds crossing, parked cars, garbage, peds waiting",
+    "trajectory_length_m": 182.27665289958472,
+    "num_frames": 40,
+    "tags": [
+      "waiting",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 8个路口, 1个人行横道, 22条车道 | 场景复杂度: complex | 轨迹长度: 182.3米 | 交通状况: Peds crossing, parked cars, garbage, peds waiting",
+    "llm_description": "场景scene-0009位于singapore-onenorth地图，包含8个路口、1个人行横道、0个交通灯、22条车道。场景复杂度为complex，轨迹长度182米。交通状况：Peds crossing, parked cars, garbage, peds waiting"
+  },
+  {
+    "scene_id": "scene-0011",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 2,
+      "num_ped_crossings": 4,
+      "num_traffic_lights": 9,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 9,
+      "lane_types": {
+        "CAR": 9
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Turn left, pass trucks on both sides, construction workers, sleeping construction workers, garbage, parked cars",
+    "trajectory_length_m": 82.55617687332827,
+    "num_frames": 40,
+    "tags": [
+      "construction",
+      "turn_left",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 2个路口, 4个人行横道, 9个交通灯, 9条车道 | 场景复杂度: moderate | 轨迹长度: 82.6米 | 交通状况: Turn left, pass trucks on both sides, construction workers, sleeping construction workers, garbage, parked cars",
+    "llm_description": "场景scene-0011位于singapore-onenorth地图，包含2个路口、4个人行横道、9个交通灯、9条车道。场景复杂度为moderate，轨迹长度83米。交通状况：Turn left, pass trucks on both sides, construction workers, sleeping construction workers, garbage, parked cars"
+  },
+  {
+    "scene_id": "scene-0019",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 9,
+      "num_ped_crossings": 2,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 22,
+      "lane_types": {
+        "CAR": 22
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Turn left, waiting peds, turn left",
+    "trajectory_length_m": 78.19033923588988,
+    "num_frames": 40,
+    "tags": [
+      "turn_left",
+      "waiting",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 9个路口, 2个人行横道, 22条车道 | 场景复杂度: complex | 轨迹长度: 78.2米 | 交通状况: Turn left, waiting peds, turn left",
+    "llm_description": "场景scene-0019位于singapore-onenorth地图，包含9个路口、2个人行横道、0个交通灯、22条车道。场景复杂度为complex，轨迹长度78米。交通状况：Turn left, waiting peds, turn left"
+  },
+  {
+    "scene_id": "scene-0020",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 8,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 21,
+      "lane_types": {
+        "CAR": 21
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Turn right, walking peds, pedestrian in blind spot in couple of frames, car park exit",
+    "trajectory_length_m": 53.46934216054712,
+    "num_frames": 39,
+    "tags": [
+      "parking_lot",
+      "turn_right",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 8个路口, 21条车道 | 场景复杂度: complex | 轨迹长度: 53.5米 | 交通状况: Turn right, walking peds, pedestrian in blind spot in couple of frames, car park exit",
+    "llm_description": "场景scene-0020位于singapore-onenorth地图，包含8个路口、0个人行横道、0个交通灯、21条车道。场景复杂度为complex，轨迹长度53米。交通状况：Turn right, walking peds, pedestrian in blind spot in couple of frames, car park exit"
+  },
+  {
+    "scene_id": "scene-0021",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 10,
+      "lane_types": {
+        "CAR": 10
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Wait at intersection, jaywalkers, parking lot, parked bicycle, turn right, construction, truck",
+    "trajectory_length_m": 23.107168441592155,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "parking_lot",
+      "construction",
+      "turn_right",
+      "waiting",
+      "jaywalker",
+      "has_cyclist",
+      "has_truck"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 3个路口, 10条车道 | 场景复杂度: moderate | 轨迹长度: 23.1米 | 交通状况: Wait at intersection, jaywalkers, parking lot, parked bicycle, turn right, construction, truck",
+    "llm_description": "场景scene-0021位于singapore-onenorth地图，包含3个路口、0个人行横道、0个交通灯、10条车道。场景复杂度为moderate，轨迹长度23米。交通状况：Wait at intersection, jaywalkers, parking lot, parked bicycle, turn right, construction, truck"
+  },
+  {
+    "scene_id": "scene-0022",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 17,
+      "lane_types": {
+        "CAR": 17
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Barriers, construction, lane switch, turn left",
+    "trajectory_length_m": 147.8353545949986,
+    "num_frames": 40,
+    "tags": [
+      "construction",
+      "turn_left",
+      "lane_change"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 17条车道 | 场景复杂度: complex | 轨迹长度: 147.8米 | 交通状况: Barriers, construction, lane switch, turn left",
+    "llm_description": "场景scene-0022位于singapore-onenorth地图，包含5个路口、0个人行横道、0个交通灯、17条车道。场景复杂度为complex，轨迹长度148米。交通状况：Barriers, construction, lane switch, turn left"
+  },
+  {
+    "scene_id": "scene-0023",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 15,
+      "lane_types": {
+        "CAR": 15
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Overtake parked car, bus turning, motorcycle",
+    "trajectory_length_m": 146.99843301554236,
+    "num_frames": 40,
+    "tags": [
+      "overtaking",
+      "has_motorcycle",
+      "has_bus"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 6个路口, 15条车道 | 场景复杂度: complex | 轨迹长度: 147.0米 | 交通状况: Overtake parked car, bus turning, motorcycle",
+    "llm_description": "场景scene-0023位于singapore-onenorth地图，包含6个路口、0个人行横道、0个交通灯、15条车道。场景复杂度为complex，轨迹长度147米。交通状况：Overtake parked car, bus turning, motorcycle"
+  },
+  {
+    "scene_id": "scene-0024",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 4,
+      "num_ped_crossings": 1,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 10,
+      "lane_types": {
+        "CAR": 10
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Intersection, peds in cafe, parked motorcycle, ped crossing",
+    "trajectory_length_m": 88.41839860192185,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "has_pedestrian",
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 4个路口, 1个人行横道, 10条车道 | 场景复杂度: moderate | 轨迹长度: 88.4米 | 交通状况: Intersection, peds in cafe, parked motorcycle, ped crossing",
+    "llm_description": "场景scene-0024位于singapore-onenorth地图，包含4个路口、1个人行横道、0个交通灯、10条车道。场景复杂度为moderate，轨迹长度88米。交通状况：Intersection, peds in cafe, parked motorcycle, ped crossing"
+  },
+  {
+    "scene_id": "scene-0025",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 1,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 2,
+      "lane_types": {
+        "CAR": 2
+      },
+      "complexity": "simple"
+    },
+    "traffic_situation": "Ped crossing street in front of ego vehicle",
+    "trajectory_length_m": 17.813811929884412,
+    "num_frames": 40,
+    "tags": [
+      "has_pedestrian"
+    ],
+    "difficulty": "easy",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 1个路口, 2条车道 | 场景复杂度: simple | 轨迹长度: 17.8米 | 交通状况: Ped crossing street in front of ego vehicle",
+    "llm_description": "场景scene-0025位于singapore-onenorth地图，包含1个路口、0个人行横道、0个交通灯、2条车道。场景复杂度为simple，轨迹长度18米。交通状况：Ped crossing street in front of ego vehicle"
+  },
+  {
+    "scene_id": "scene-0026",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 3,
+      "num_traffic_lights": 7,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 7,
+      "lane_types": {
+        "CAR": 7
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Parked cars, peds on the roadside",
+    "trajectory_length_m": 105.22532019983174,
+    "num_frames": 39,
+    "tags": [
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 3个路口, 3个人行横道, 7个交通灯, 7条车道 | 场景复杂度: moderate | 轨迹长度: 105.2米 | 交通状况: Parked cars, peds on the roadside",
+    "llm_description": "场景scene-0026位于singapore-onenorth地图，包含3个路口、3个人行横道、7个交通灯、7条车道。场景复杂度为moderate，轨迹长度105米。交通状况：Parked cars, peds on the roadside"
+  },
+  {
+    "scene_id": "scene-0027",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 3,
+      "num_traffic_lights": 7,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 17,
+      "lane_types": {
+        "CAR": 17
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Delivery motorcycle turns left, veh turn right",
+    "trajectory_length_m": 109.44711092727587,
+    "num_frames": 40,
+    "tags": [
+      "turn_right",
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 6个路口, 3个人行横道, 7个交通灯, 17条车道 | 场景复杂度: complex | 轨迹长度: 109.4米 | 交通状况: Delivery motorcycle turns left, veh turn right",
+    "llm_description": "场景scene-0027位于singapore-onenorth地图，包含6个路口、3个人行横道、7个交通灯、17条车道。场景复杂度为complex，轨迹长度109米。交通状况：Delivery motorcycle turns left, veh turn right"
+  },
+  {
+    "scene_id": "scene-0028",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 6,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 22,
+      "lane_types": {
+        "CAR": 22
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Taxi parked on road, bicycle rack, many peds, many jaywalkers, parked bicycles, ped exiting taxi, ped crossing traffic light, lane change, peds crossing crosswalk",
+    "trajectory_length_m": 69.66745606640615,
+    "num_frames": 40,
+    "tags": [
+      "lane_change",
+      "has_pedestrian",
+      "jaywalker",
+      "has_cyclist"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 6个路口, 6个人行横道, 14个交通灯, 22条车道 | 场景复杂度: complex | 轨迹长度: 69.7米 | 交通状况: Taxi parked on road, bicycle rack, many peds, many jaywalkers, parked bicycles, ped exiting taxi, ped crossing traffic light, lane change, peds crossing crosswalk",
+    "llm_description": "场景scene-0028位于singapore-onenorth地图，包含6个路口、6个人行横道、14个交通灯、22条车道。场景复杂度为complex，轨迹长度70米。交通状况：Taxi parked on road, bicycle rack, many peds, many jaywalkers, parked bicycles, ped exiting taxi, ped crossing traffic light, lane change, peds crossing crosswalk"
+  },
+  {
+    "scene_id": "scene-0029",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 6,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 10,
+      "lane_types": {
+        "CAR": 10
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Waiting, peds crossing intersection",
+    "trajectory_length_m": 0.0016620000581328953,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "waiting",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 3个路口, 6个人行横道, 14个交通灯, 10条车道 | 场景复杂度: moderate | 轨迹长度: 0.0米 | 交通状况: Waiting, peds crossing intersection",
+    "llm_description": "场景scene-0029位于singapore-onenorth地图，包含3个路口、6个人行横道、14个交通灯、10条车道。场景复杂度为moderate，轨迹长度0米。交通状况：Waiting, peds crossing intersection"
+  },
+  {
+    "scene_id": "scene-0030",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 6,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 16,
+      "lane_types": {
+        "CAR": 16
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Two parked motorcycles, overtake",
+    "trajectory_length_m": 105.19173601510789,
+    "num_frames": 40,
+    "tags": [
+      "overtaking",
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 3个路口, 6个人行横道, 14个交通灯, 16条车道 | 场景复杂度: moderate | 轨迹长度: 105.2米 | 交通状况: Two parked motorcycles, overtake",
+    "llm_description": "场景scene-0030位于singapore-onenorth地图，包含3个路口、6个人行横道、14个交通灯、16条车道。场景复杂度为moderate，轨迹长度105米。交通状况：Two parked motorcycles, overtake"
+  },
+  {
+    "scene_id": "scene-0031",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 3,
+      "num_traffic_lights": 5,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 17,
+      "lane_types": {
+        "CAR": 17
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Construction, workers sitting on grass, garbage",
+    "trajectory_length_m": 150.09116308632494,
+    "num_frames": 40,
+    "tags": [
+      "construction"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 3个人行横道, 5个交通灯, 17条车道 | 场景复杂度: complex | 轨迹长度: 150.1米 | 交通状况: Construction, workers sitting on grass, garbage",
+    "llm_description": "场景scene-0031位于singapore-onenorth地图，包含5个路口、3个人行横道、5个交通灯、17条车道。场景复杂度为complex，轨迹长度150米。交通状况：Construction, workers sitting on grass, garbage"
+  },
+  {
+    "scene_id": "scene-0032",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 7,
+      "num_traffic_lights": 11,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 15,
+      "lane_types": {
+        "CAR": 15
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Turn left, motorcycle driving, ped sitting",
+    "trajectory_length_m": 113.94318683540709,
+    "num_frames": 40,
+    "tags": [
+      "turn_left",
+      "has_pedestrian",
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 6个路口, 7个人行横道, 11个交通灯, 15条车道 | 场景复杂度: complex | 轨迹长度: 113.9米 | 交通状况: Turn left, motorcycle driving, ped sitting",
+    "llm_description": "场景scene-0032位于singapore-onenorth地图，包含6个路口、7个人行横道、11个交通灯、15条车道。场景复杂度为complex，轨迹长度114米。交通状况：Turn left, motorcycle driving, ped sitting"
+  },
+  {
+    "scene_id": "scene-0033",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 8,
+      "num_ped_crossings": 7,
+      "num_traffic_lights": 12,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 21,
+      "lane_types": {
+        "CAR": 21
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Low traffic, following bus",
+    "trajectory_length_m": 188.0147875202068,
+    "num_frames": 40,
+    "tags": [
+      "following",
+      "has_bus"
+    ],
+    "difficulty": "easy",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 8个路口, 7个人行横道, 12个交通灯, 21条车道 | 场景复杂度: complex | 轨迹长度: 188.0米 | 交通状况: Low traffic, following bus",
+    "llm_description": "场景scene-0033位于singapore-onenorth地图，包含8个路口、7个人行横道、12个交通灯、21条车道。场景复杂度为complex，轨迹长度188米。交通状况：Low traffic, following bus"
+  },
+  {
+    "scene_id": "scene-0034",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 7,
+      "num_ped_crossings": 1,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 15,
+      "lane_types": {
+        "CAR": 15
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "No traffic, dead end street, overtake parked truck",
+    "trajectory_length_m": 147.73158219382012,
+    "num_frames": 39,
+    "tags": [
+      "overtaking",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 7个路口, 1个人行横道, 15条车道 | 场景复杂度: complex | 轨迹长度: 147.7米 | 交通状况: No traffic, dead end street, overtake parked truck",
+    "llm_description": "场景scene-0034位于singapore-onenorth地图，包含7个路口、1个人行横道、0个交通灯、15条车道。场景复杂度为complex，轨迹长度148米。交通状况：No traffic, dead end street, overtake parked truck"
+  },
+  {
+    "scene_id": "scene-0042",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 2,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 28,
+      "lane_types": {
+        "CAR": 28
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Parked cars, many peds, parked bicycles, trash can, parking lots",
+    "trajectory_length_m": 220.14916662980863,
+    "num_frames": 41,
+    "tags": [
+      "parking_lot",
+      "has_pedestrian",
+      "has_cyclist"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 6个路口, 2个人行横道, 28条车道 | 场景复杂度: complex | 轨迹长度: 220.1米 | 交通状况: Parked cars, many peds, parked bicycles, trash can, parking lots",
+    "llm_description": "场景scene-0042位于singapore-onenorth地图，包含6个路口、2个人行横道、0个交通灯、28条车道。场景复杂度为complex，轨迹长度220米。交通状况：Parked cars, many peds, parked bicycles, trash can, parking lots"
+  },
+  {
+    "scene_id": "scene-0043",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 10,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 24,
+      "lane_types": {
+        "CAR": 24
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Busy intersection, oncoming traffic, construction zone on the left",
+    "trajectory_length_m": 62.0094532283564,
+    "num_frames": 39,
+    "tags": [
+      "intersection",
+      "construction",
+      "has_bus"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 10个人行横道, 14个交通灯, 24条车道 | 场景复杂度: complex | 轨迹长度: 62.0米 | 交通状况: Busy intersection, oncoming traffic, construction zone on the left",
+    "llm_description": "场景scene-0043位于singapore-onenorth地图，包含5个路口、10个人行横道、14个交通灯、24条车道。场景复杂度为complex，轨迹长度62米。交通状况：Busy intersection, oncoming traffic, construction zone on the left"
+  },
+  {
+    "scene_id": "scene-0044",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 9,
+      "num_ped_crossings": 7,
+      "num_traffic_lights": 11,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 20,
+      "lane_types": {
+        "CAR": 20
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Truck turns, parked cars, bump, bikes",
+    "trajectory_length_m": 194.83191741679525,
+    "num_frames": 40,
+    "tags": [
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 9个路口, 7个人行横道, 11个交通灯, 20条车道 | 场景复杂度: complex | 轨迹长度: 194.8米 | 交通状况: Truck turns, parked cars, bump, bikes",
+    "llm_description": "场景scene-0044位于singapore-onenorth地图，包含9个路口、7个人行横道、11个交通灯、20条车道。场景复杂度为complex，轨迹长度195米。交通状况：Truck turns, parked cars, bump, bikes"
+  },
+  {
+    "scene_id": "scene-0045",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 4,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 2,
+      "total_lanes": 11,
+      "lane_types": {
+        "CAR": 11
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Full parking lot, peds, exiting from car park",
+    "trajectory_length_m": 59.924355232667864,
+    "num_frames": 39,
+    "tags": [
+      "parking_lot",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 4个路口, 2个停车区, 11条车道 | 场景复杂度: moderate | 轨迹长度: 59.9米 | 交通状况: Full parking lot, peds, exiting from car park",
+    "llm_description": "场景scene-0045位于singapore-onenorth地图，包含4个路口、0个人行横道、0个交通灯、11条车道。场景复杂度为moderate，轨迹长度60米。交通状况：Full parking lot, peds, exiting from car park"
+  },
+  {
+    "scene_id": "scene-0046",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 10,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 24,
+      "lane_types": {
+        "CAR": 24
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Busy intersection, ped crossing, waiting for traffic light, construction zone on the left",
+    "trajectory_length_m": 48.740670032226724,
+    "num_frames": 39,
+    "tags": [
+      "intersection",
+      "construction",
+      "waiting",
+      "has_pedestrian",
+      "has_bus"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 10个人行横道, 14个交通灯, 24条车道 | 场景复杂度: complex | 轨迹长度: 48.7米 | 交通状况: Busy intersection, ped crossing, waiting for traffic light, construction zone on the left",
+    "llm_description": "场景scene-0046位于singapore-onenorth地图，包含5个路口、10个人行横道、14个交通灯、24条车道。场景复杂度为complex，轨迹长度49米。交通状况：Busy intersection, ped crossing, waiting for traffic light, construction zone on the left"
+  },
+  {
+    "scene_id": "scene-0047",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 9,
+      "num_ped_crossings": 9,
+      "num_traffic_lights": 16,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 23,
+      "lane_types": {
+        "CAR": 23
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Construction workers close to road, vehicle turn out, cross intersection",
+    "trajectory_length_m": 196.6269556295131,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "construction"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 9个路口, 9个人行横道, 16个交通灯, 23条车道 | 场景复杂度: complex | 轨迹长度: 196.6米 | 交通状况: Construction workers close to road, vehicle turn out, cross intersection",
+    "llm_description": "场景scene-0047位于singapore-onenorth地图，包含9个路口、9个人行横道、16个交通灯、23条车道。场景复杂度为complex，轨迹长度197米。交通状况：Construction workers close to road, vehicle turn out, cross intersection"
+  },
+  {
+    "scene_id": "scene-0048",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 4,
+      "num_ped_crossings": 12,
+      "num_traffic_lights": 21,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 14,
+      "lane_types": {
+        "CAR": 14
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Construction, narrow road, construction workers, heavy construction vehicles, right turn",
+    "trajectory_length_m": 172.10007184062798,
+    "num_frames": 40,
+    "tags": [
+      "construction"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 4个路口, 12个人行横道, 21个交通灯, 14条车道 | 场景复杂度: moderate | 轨迹长度: 172.1米 | 交通状况: Construction, narrow road, construction workers, heavy construction vehicles, right turn",
+    "llm_description": "场景scene-0048位于singapore-onenorth地图，包含4个路口、12个人行横道、21个交通灯、14条车道。场景复杂度为moderate，轨迹长度172米。交通状况：Construction, narrow road, construction workers, heavy construction vehicles, right turn"
+  },
+  {
+    "scene_id": "scene-0049",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 18,
+      "lane_types": {
+        "CAR": 18
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Construction, barriers behind net, parked trucks, excavators, turn left",
+    "trajectory_length_m": 185.25634489768828,
+    "num_frames": 39,
+    "tags": [
+      "construction",
+      "turn_left",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 18条车道 | 场景复杂度: complex | 轨迹长度: 185.3米 | 交通状况: Construction, barriers behind net, parked trucks, excavators, turn left",
+    "llm_description": "场景scene-0049位于singapore-onenorth地图，包含5个路口、0个人行横道、0个交通灯、18条车道。场景复杂度为complex，轨迹长度185米。交通状况：Construction, barriers behind net, parked trucks, excavators, turn left"
+  },
+  {
+    "scene_id": "scene-0050",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 7,
+      "num_ped_crossings": 1,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 22,
+      "lane_types": {
+        "CAR": 22
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Narrow street, seveal peds, shadows, turn left, parked motorcycle",
+    "trajectory_length_m": 154.66733075805413,
+    "num_frames": 39,
+    "tags": [
+      "turn_left",
+      "has_pedestrian",
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 7个路口, 1个人行横道, 22条车道 | 场景复杂度: complex | 轨迹长度: 154.7米 | 交通状况: Narrow street, seveal peds, shadows, turn left, parked motorcycle",
+    "llm_description": "场景scene-0050位于singapore-onenorth地图，包含7个路口、1个人行横道、0个交通灯、22条车道。场景复杂度为complex，轨迹长度155米。交通状况：Narrow street, seveal peds, shadows, turn left, parked motorcycle"
+  },
+  {
+    "scene_id": "scene-0052",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 1,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 10,
+      "lane_types": {
+        "CAR": 10
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Oncoming car in the same lane, overtake parked car, turn left",
+    "trajectory_length_m": 124.46312257491608,
+    "num_frames": 40,
+    "tags": [
+      "turn_left",
+      "overtaking"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 3个路口, 1个交通灯, 10条车道 | 场景复杂度: moderate | 轨迹长度: 124.5米 | 交通状况: Oncoming car in the same lane, overtake parked car, turn left",
+    "llm_description": "场景scene-0052位于singapore-onenorth地图，包含3个路口、0个人行横道、1个交通灯、10条车道。场景复杂度为moderate，轨迹长度124米。交通状况：Oncoming car in the same lane, overtake parked car, turn left"
+  },
+  {
+    "scene_id": "scene-0053",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 10,
+      "num_ped_crossings": 9,
+      "num_traffic_lights": 10,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 38,
+      "lane_types": {
+        "CAR": 38
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Cross intersection in group of cars, peds, bike rack",
+    "trajectory_length_m": 194.1359352303734,
+    "num_frames": 39,
+    "tags": [
+      "intersection",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 10个路口, 9个人行横道, 10个交通灯, 38条车道 | 场景复杂度: complex | 轨迹长度: 194.1米 | 交通状况: Cross intersection in group of cars, peds, bike rack",
+    "llm_description": "场景scene-0053位于singapore-onenorth地图，包含10个路口、9个人行横道、10个交通灯、38条车道。场景复杂度为complex，轨迹长度194米。交通状况：Cross intersection in group of cars, peds, bike rack"
+  },
+  {
+    "scene_id": "scene-0054",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 4,
+      "num_traffic_lights": 9,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 12,
+      "lane_types": {
+        "CAR": 12
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Turn left, many parked heavy trucks, workers",
+    "trajectory_length_m": 151.51485606101883,
+    "num_frames": 39,
+    "tags": [
+      "turn_left",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 3个路口, 4个人行横道, 9个交通灯, 12条车道 | 场景复杂度: moderate | 轨迹长度: 151.5米 | 交通状况: Turn left, many parked heavy trucks, workers",
+    "llm_description": "场景scene-0054位于singapore-onenorth地图，包含3个路口、4个人行横道、9个交通灯、12条车道。场景复杂度为moderate，轨迹长度152米。交通状况：Turn left, many parked heavy trucks, workers"
+  },
+  {
+    "scene_id": "scene-0055",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 9,
+      "num_ped_crossings": 1,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 20,
+      "lane_types": {
+        "CAR": 20
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Bus stop left, parked cars right, oncoming bus",
+    "trajectory_length_m": 224.076333342705,
+    "num_frames": 40,
+    "tags": [
+      "has_bus"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 9个路口, 1个人行横道, 20条车道 | 场景复杂度: complex | 轨迹长度: 224.1米 | 交通状况: Bus stop left, parked cars right, oncoming bus",
+    "llm_description": "场景scene-0055位于singapore-onenorth地图，包含9个路口、1个人行横道、0个交通灯、20条车道。场景复杂度为complex，轨迹长度224米。交通状况：Bus stop left, parked cars right, oncoming bus"
+  },
+  {
+    "scene_id": "scene-0056",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 7,
+      "num_traffic_lights": 13,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 17,
+      "lane_types": {
+        "CAR": 17
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Peds, nature, construction, trash can, parked truck, turn right",
+    "trajectory_length_m": 176.5643452898266,
+    "num_frames": 41,
+    "tags": [
+      "construction",
+      "turn_right",
+      "has_pedestrian",
+      "has_truck"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 6个路口, 7个人行横道, 13个交通灯, 17条车道 | 场景复杂度: complex | 轨迹长度: 176.6米 | 交通状况: Peds, nature, construction, trash can, parked truck, turn right",
+    "llm_description": "场景scene-0056位于singapore-onenorth地图，包含6个路口、7个人行横道、13个交通灯、17条车道。场景复杂度为complex，轨迹长度177米。交通状况：Peds, nature, construction, trash can, parked truck, turn right"
+  },
+  {
+    "scene_id": "scene-0057",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 7,
+      "num_ped_crossings": 6,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 29,
+      "lane_types": {
+        "CAR": 29
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Jaywalkers, parked bike and scooter, parked car on the main road",
+    "trajectory_length_m": 189.94514394387207,
+    "num_frames": 39,
+    "tags": [
+      "jaywalker"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 7个路口, 6个人行横道, 14个交通灯, 29条车道 | 场景复杂度: complex | 轨迹长度: 189.9米 | 交通状况: Jaywalkers, parked bike and scooter, parked car on the main road",
+    "llm_description": "场景scene-0057位于singapore-onenorth地图，包含7个路口、6个人行横道、14个交通灯、29条车道。场景复杂度为complex，轨迹长度190米。交通状况：Jaywalkers, parked bike and scooter, parked car on the main road"
+  },
+  {
+    "scene_id": "scene-0058",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 18,
+      "lane_types": {
+        "CAR": 18
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Construction, strange cleaning vehicle parked on our lane",
+    "trajectory_length_m": 187.2113312364365,
+    "num_frames": 39,
+    "tags": [
+      "construction"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 18条车道 | 场景复杂度: complex | 轨迹长度: 187.2米 | 交通状况: Construction, strange cleaning vehicle parked on our lane",
+    "llm_description": "场景scene-0058位于singapore-onenorth地图，包含5个路口、0个人行横道、0个交通灯、18条车道。场景复杂度为complex，轨迹长度187米。交通状况：Construction, strange cleaning vehicle parked on our lane"
+  },
+  {
+    "scene_id": "scene-0059",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 2,
+      "num_ped_crossings": 2,
+      "num_traffic_lights": 4,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 7,
+      "lane_types": {
+        "CAR": 7
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Wait at intersection, bike on sidewalk, worker blowing leaves",
+    "trajectory_length_m": 0.005575143380532505,
+    "num_frames": 41,
+    "tags": [
+      "intersection",
+      "waiting"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 2个路口, 2个人行横道, 4个交通灯, 7条车道 | 场景复杂度: moderate | 轨迹长度: 0.0米 | 交通状况: Wait at intersection, bike on sidewalk, worker blowing leaves",
+    "llm_description": "场景scene-0059位于singapore-onenorth地图，包含2个路口、2个人行横道、4个交通灯、7条车道。场景复杂度为moderate，轨迹长度0米。交通状况：Wait at intersection, bike on sidewalk, worker blowing leaves"
+  },
+  {
+    "scene_id": "scene-0060",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 2,
+      "num_ped_crossings": 2,
+      "num_traffic_lights": 4,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 7,
+      "lane_types": {
+        "CAR": 7
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Wait at intersection, bike on sidewalk, worker blowing leaves, bicycle crossing",
+    "trajectory_length_m": 0.05207275041737314,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "waiting",
+      "has_cyclist"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 2个路口, 2个人行横道, 4个交通灯, 7条车道 | 场景复杂度: moderate | 轨迹长度: 0.1米 | 交通状况: Wait at intersection, bike on sidewalk, worker blowing leaves, bicycle crossing",
+    "llm_description": "场景scene-0060位于singapore-onenorth地图，包含2个路口、2个人行横道、4个交通灯、7条车道。场景复杂度为moderate，轨迹长度0米。交通状况：Wait at intersection, bike on sidewalk, worker blowing leaves, bicycle crossing"
+  },
+  {
+    "scene_id": "scene-0061",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 7,
+      "num_ped_crossings": 10,
+      "num_traffic_lights": 14,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 25,
+      "lane_types": {
+        "CAR": 25
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Parked truck, construction, intersection, turn left, following a van",
+    "trajectory_length_m": 90.80651616424741,
+    "num_frames": 39,
+    "tags": [
+      "intersection",
+      "construction",
+      "turn_left",
+      "following",
+      "has_truck"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 7个路口, 10个人行横道, 14个交通灯, 25条车道 | 场景复杂度: complex | 轨迹长度: 90.8米 | 交通状况: Parked truck, construction, intersection, turn left, following a van",
+    "llm_description": "场景scene-0061位于singapore-onenorth地图，包含7个路口、10个人行横道、14个交通灯、25条车道。场景复杂度为complex，轨迹长度91米。交通状况：Parked truck, construction, intersection, turn left, following a van"
+  },
+  {
+    "scene_id": "scene-0063",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 4,
+      "num_ped_crossings": 5,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 9,
+      "lane_types": {
+        "CAR": 9
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Exit passage, parking lot, flag, trucks, wait at intersection",
+    "trajectory_length_m": 93.42250822802825,
+    "num_frames": 39,
+    "tags": [
+      "intersection",
+      "parking_lot",
+      "waiting",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 4个路口, 5个人行横道, 9条车道 | 场景复杂度: moderate | 轨迹长度: 93.4米 | 交通状况: Exit passage, parking lot, flag, trucks, wait at intersection",
+    "llm_description": "场景scene-0063位于boston-seaport地图，包含4个路口、5个人行横道、0个交通灯、9条车道。场景复杂度为moderate，轨迹长度93米。交通状况：Exit passage, parking lot, flag, trucks, wait at intersection"
+  },
+  {
+    "scene_id": "scene-0065",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 9,
+      "num_ped_crossings": 12,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 1,
+      "total_lanes": 25,
+      "lane_types": {
+        "CAR": 25
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Wait at intersection, truck, peds, turn right, parking lot",
+    "trajectory_length_m": 126.04751916803417,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "parking_lot",
+      "turn_right",
+      "waiting",
+      "has_pedestrian",
+      "has_truck"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: boston-seaport | 道路结构: 9个路口, 12个人行横道, 1个停车区, 25条车道 | 场景复杂度: complex | 轨迹长度: 126.0米 | 交通状况: Wait at intersection, truck, peds, turn right, parking lot",
+    "llm_description": "场景scene-0065位于boston-seaport地图，包含9个路口、12个人行横道、0个交通灯、25条车道。场景复杂度为complex，轨迹长度126米。交通状况：Wait at intersection, truck, peds, turn right, parking lot"
+  },
+  {
+    "scene_id": "scene-0066",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 4,
+      "num_ped_crossings": 5,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 2,
+      "total_lanes": 11,
+      "lane_types": {
+        "CAR": 11
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Parking lots, parked truck, construction, congestion, worker directing traffic, passing cars",
+    "trajectory_length_m": 6.518396059049348,
+    "num_frames": 39,
+    "tags": [
+      "parking_lot",
+      "construction",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 4个路口, 5个人行横道, 2个停车区, 11条车道 | 场景复杂度: moderate | 轨迹长度: 6.5米 | 交通状况: Parking lots, parked truck, construction, congestion, worker directing traffic, passing cars",
+    "llm_description": "场景scene-0066位于boston-seaport地图，包含4个路口、5个人行横道、0个交通灯、11条车道。场景复杂度为moderate，轨迹长度7米。交通状况：Parking lots, parked truck, construction, congestion, worker directing traffic, passing cars"
+  },
+  {
+    "scene_id": "scene-0067",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 7,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 4,
+      "total_lanes": 14,
+      "lane_types": {
+        "CAR": 14
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Exit construction, ped on crosswalk, construction workers, parking lot",
+    "trajectory_length_m": 65.08566527322822,
+    "num_frames": 40,
+    "tags": [
+      "parking_lot",
+      "construction",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 5个路口, 7个人行横道, 4个停车区, 14条车道 | 场景复杂度: complex | 轨迹长度: 65.1米 | 交通状况: Exit construction, ped on crosswalk, construction workers, parking lot",
+    "llm_description": "场景scene-0067位于boston-seaport地图，包含5个路口、7个人行横道、0个交通灯、14条车道。场景复杂度为complex，轨迹长度65米。交通状况：Exit construction, ped on crosswalk, construction workers, parking lot"
+  },
+  {
+    "scene_id": "scene-0068",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 15,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 20,
+      "lane_types": {
+        "CAR": 20
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Two turning trucks, wait, turn left",
+    "trajectory_length_m": 106.934498485564,
+    "num_frames": 39,
+    "tags": [
+      "turn_left",
+      "waiting",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 5个路口, 15个人行横道, 20条车道 | 场景复杂度: complex | 轨迹长度: 106.9米 | 交通状况: Two turning trucks, wait, turn left",
+    "llm_description": "场景scene-0068位于boston-seaport地图，包含5个路口、15个人行横道、0个交通灯、20条车道。场景复杂度为complex，轨迹长度107米。交通状况：Two turning trucks, wait, turn left"
+  },
+  {
+    "scene_id": "scene-0069",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 7,
+      "num_ped_crossings": 14,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 1,
+      "total_lanes": 24,
+      "lane_types": {
+        "CAR": 24
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Turn left, peds near parked bus, bird",
+    "trajectory_length_m": 134.11486151112945,
+    "num_frames": 40,
+    "tags": [
+      "turn_left",
+      "has_pedestrian",
+      "has_bus"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 7个路口, 14个人行横道, 1个停车区, 24条车道 | 场景复杂度: complex | 轨迹长度: 134.1米 | 交通状况: Turn left, peds near parked bus, bird",
+    "llm_description": "场景scene-0069位于boston-seaport地图，包含7个路口、14个人行横道、0个交通灯、24条车道。场景复杂度为complex，轨迹长度134米。交通状况：Turn left, peds near parked bus, bird"
+  },
+  {
+    "scene_id": "scene-0070",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 5,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 1,
+      "total_lanes": 18,
+      "lane_types": {
+        "CAR": 18
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Peds, ped with bag, bus stop, parking lot, turn right, follow cyclist, trailers, turn left",
+    "trajectory_length_m": 135.81936970409132,
+    "num_frames": 40,
+    "tags": [
+      "parking_lot",
+      "turn_left",
+      "turn_right",
+      "following",
+      "has_pedestrian",
+      "has_cyclist",
+      "has_bus"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 6个路口, 5个人行横道, 1个停车区, 18条车道 | 场景复杂度: complex | 轨迹长度: 135.8米 | 交通状况: Peds, ped with bag, bus stop, parking lot, turn right, follow cyclist, trailers, turn left",
+    "llm_description": "场景scene-0070位于boston-seaport地图，包含6个路口、5个人行横道、0个交通灯、18条车道。场景复杂度为complex，轨迹长度136米。交通状况：Peds, ped with bag, bus stop, parking lot, turn right, follow cyclist, trailers, turn left"
+  },
+  {
+    "scene_id": "scene-0072",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 2,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 1,
+      "total_lanes": 6,
+      "lane_types": {
+        "CAR": 6
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Wait at intersection, running ped",
+    "trajectory_length_m": 16.19312293678317,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "waiting",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 3个路口, 2个人行横道, 1个停车区, 6条车道 | 场景复杂度: moderate | 轨迹长度: 16.2米 | 交通状况: Wait at intersection, running ped",
+    "llm_description": "场景scene-0072位于boston-seaport地图，包含3个路口、2个人行横道、0个交通灯、6条车道。场景复杂度为moderate，轨迹长度16米。交通状况：Wait at intersection, running ped"
+  },
+  {
+    "scene_id": "scene-0073",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 7,
+      "num_ped_crossings": 13,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 19,
+      "lane_types": {
+        "CAR": 19
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Parked scooter, flock of pigeons, person sitting on top of bench, two trucks passing, turn right",
+    "trajectory_length_m": 106.98815657946265,
+    "num_frames": 40,
+    "tags": [
+      "turn_right",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 7个路口, 13个人行横道, 19条车道 | 场景复杂度: complex | 轨迹长度: 107.0米 | 交通状况: Parked scooter, flock of pigeons, person sitting on top of bench, two trucks passing, turn right",
+    "llm_description": "场景scene-0073位于boston-seaport地图，包含7个路口、13个人行横道、0个交通灯、19条车道。场景复杂度为complex，轨迹长度107米。交通状况：Parked scooter, flock of pigeons, person sitting on top of bench, two trucks passing, turn right"
+  },
+  {
+    "scene_id": "scene-0074",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 14,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 16,
+      "lane_types": {
+        "CAR": 16
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Wait at intersection, turn left, bike rack, parked cars, peds",
+    "trajectory_length_m": 80.07210074062138,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "turn_left",
+      "waiting",
+      "has_pedestrian"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: boston-seaport | 道路结构: 6个路口, 14个人行横道, 16条车道 | 场景复杂度: complex | 轨迹长度: 80.1米 | 交通状况: Wait at intersection, turn left, bike rack, parked cars, peds",
+    "llm_description": "场景scene-0074位于boston-seaport地图，包含6个路口、14个人行横道、0个交通灯、16条车道。场景复杂度为complex，轨迹长度80米。交通状况：Wait at intersection, turn left, bike rack, parked cars, peds"
+  },
+  {
+    "scene_id": "scene-0075",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 8,
+      "num_ped_crossings": 12,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 11,
+      "total_lanes": 20,
+      "lane_types": {
+        "CAR": 20
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Parked cars, oncoming semi, two oncoming bikes, parked motorcycle, bike rack",
+    "trajectory_length_m": 176.10654506064574,
+    "num_frames": 39,
+    "tags": [
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 8个路口, 12个人行横道, 11个停车区, 20条车道 | 场景复杂度: complex | 轨迹长度: 176.1米 | 交通状况: Parked cars, oncoming semi, two oncoming bikes, parked motorcycle, bike rack",
+    "llm_description": "场景scene-0075位于boston-seaport地图，包含8个路口、12个人行横道、0个交通灯、20条车道。场景复杂度为complex，轨迹长度176米。交通状况：Parked cars, oncoming semi, two oncoming bikes, parked motorcycle, bike rack"
+  },
+  {
+    "scene_id": "scene-0076",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 8,
+      "num_ped_crossings": 3,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 1,
+      "total_lanes": 22,
+      "lane_types": {
+        "CAR": 22
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Turn right, follow cyclist, turn right",
+    "trajectory_length_m": 104.6641398249757,
+    "num_frames": 40,
+    "tags": [
+      "turn_right",
+      "following",
+      "has_cyclist"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 8个路口, 3个人行横道, 1个停车区, 22条车道 | 场景复杂度: complex | 轨迹长度: 104.7米 | 交通状况: Turn right, follow cyclist, turn right",
+    "llm_description": "场景scene-0076位于boston-seaport地图，包含8个路口、3个人行横道、0个交通灯、22条车道。场景复杂度为complex，轨迹长度105米。交通状况：Turn right, follow cyclist, turn right"
+  },
+  {
+    "scene_id": "scene-0120",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 4,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 2,
+      "total_lanes": 11,
+      "lane_types": {
+        "CAR": 11
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Parked motorcycles, parking lot, wait at intersection, truck, ped very close to ego-vehicle",
+    "trajectory_length_m": 52.80116551419755,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "parking_lot",
+      "waiting",
+      "has_pedestrian",
+      "has_motorcycle",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 4个路口, 2个停车区, 11条车道 | 场景复杂度: moderate | 轨迹长度: 52.8米 | 交通状况: Parked motorcycles, parking lot, wait at intersection, truck, ped very close to ego-vehicle",
+    "llm_description": "场景scene-0120位于singapore-onenorth地图，包含4个路口、0个人行横道、0个交通灯、11条车道。场景复杂度为moderate，轨迹长度53米。交通状况：Parked motorcycles, parking lot, wait at intersection, truck, ped very close to ego-vehicle"
+  },
+  {
+    "scene_id": "scene-0121",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 13,
+      "num_ped_crossings": 12,
+      "num_traffic_lights": 16,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 44,
+      "lane_types": {
+        "CAR": 44
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Peds, follow motorcycle, motorcycle turns right",
+    "trajectory_length_m": 188.86837969821448,
+    "num_frames": 40,
+    "tags": [
+      "following",
+      "has_pedestrian",
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 13个路口, 12个人行横道, 16个交通灯, 44条车道 | 场景复杂度: complex | 轨迹长度: 188.9米 | 交通状况: Peds, follow motorcycle, motorcycle turns right",
+    "llm_description": "场景scene-0121位于singapore-onenorth地图，包含13个路口、12个人行横道、16个交通灯、44条车道。场景复杂度为complex，轨迹长度189米。交通状况：Peds, follow motorcycle, motorcycle turns right"
+  },
+  {
+    "scene_id": "scene-0122",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 15,
+      "lane_types": {
+        "CAR": 15
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Fast motorcycle on street ahead, stop, parked bicycles, turn right",
+    "trajectory_length_m": 82.12910556391724,
+    "num_frames": 39,
+    "tags": [
+      "turn_right",
+      "has_cyclist",
+      "has_motorcycle"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 3个路口, 15条车道 | 场景复杂度: moderate | 轨迹长度: 82.1米 | 交通状况: Fast motorcycle on street ahead, stop, parked bicycles, turn right",
+    "llm_description": "场景scene-0122位于singapore-onenorth地图，包含3个路口、0个人行横道、0个交通灯、15条车道。场景复杂度为moderate，轨迹长度82米。交通状况：Fast motorcycle on street ahead, stop, parked bicycles, turn right"
+  },
+  {
+    "scene_id": "scene-0123",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 2,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 18,
+      "lane_types": {
+        "CAR": 18
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Monument, truck, peds, turn left, downhill",
+    "trajectory_length_m": 179.18666815406525,
+    "num_frames": 40,
+    "tags": [
+      "turn_left",
+      "has_pedestrian",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 2个人行横道, 18条车道 | 场景复杂度: complex | 轨迹长度: 179.2米 | 交通状况: Monument, truck, peds, turn left, downhill",
+    "llm_description": "场景scene-0123位于singapore-onenorth地图，包含5个路口、2个人行横道、0个交通灯、18条车道。场景复杂度为complex，轨迹长度179米。交通状况：Monument, truck, peds, turn left, downhill"
+  },
+  {
+    "scene_id": "scene-0124",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 7,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 41,
+      "lane_types": {
+        "CAR": 41
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Many peds, parked buses, parked cars",
+    "trajectory_length_m": 206.29596884130433,
+    "num_frames": 40,
+    "tags": [
+      "has_pedestrian",
+      "has_bus"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 7个路口, 41条车道 | 场景复杂度: complex | 轨迹长度: 206.3米 | 交通状况: Many peds, parked buses, parked cars",
+    "llm_description": "场景scene-0124位于singapore-onenorth地图，包含7个路口、0个人行横道、0个交通灯、41条车道。场景复杂度为complex，轨迹长度206米。交通状况：Many peds, parked buses, parked cars"
+  },
+  {
+    "scene_id": "scene-0125",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 33,
+      "lane_types": {
+        "CAR": 33
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Many parked cars, animal, many peds, wait at intersection",
+    "trajectory_length_m": 153.94908984061294,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "waiting",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 33条车道 | 场景复杂度: complex | 轨迹长度: 153.9米 | 交通状况: Many parked cars, animal, many peds, wait at intersection",
+    "llm_description": "场景scene-0125位于singapore-onenorth地图，包含5个路口、0个人行横道、0个交通灯、33条车道。场景复杂度为complex，轨迹长度154米。交通状况：Many parked cars, animal, many peds, wait at intersection"
+  },
+  {
+    "scene_id": "scene-0126",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 14,
+      "lane_types": {
+        "CAR": 14
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Delayed left turn, jaywalker, parking lot, bus stops, parked bicycle, truck, turn right",
+    "trajectory_length_m": 79.55659351549062,
+    "num_frames": 40,
+    "tags": [
+      "parking_lot",
+      "turn_right",
+      "jaywalker",
+      "has_cyclist",
+      "has_truck",
+      "has_bus"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 14条车道 | 场景复杂度: complex | 轨迹长度: 79.6米 | 交通状况: Delayed left turn, jaywalker, parking lot, bus stops, parked bicycle, truck, turn right",
+    "llm_description": "场景scene-0126位于singapore-onenorth地图，包含5个路口、0个人行横道、0个交通灯、14条车道。场景复杂度为complex，轨迹长度80米。交通状况：Delayed left turn, jaywalker, parking lot, bus stops, parked bicycle, truck, turn right"
+  },
+  {
+    "scene_id": "scene-0127",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 0,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 3,
+      "total_lanes": 17,
+      "lane_types": {
+        "CAR": 17
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Enter car park, jaywalker, parked motorcycles, pass a bus",
+    "trajectory_length_m": 83.19104325816603,
+    "num_frames": 40,
+    "tags": [
+      "parking_lot",
+      "jaywalker",
+      "has_motorcycle",
+      "has_bus"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 6个路口, 3个停车区, 17条车道 | 场景复杂度: complex | 轨迹长度: 83.2米 | 交通状况: Enter car park, jaywalker, parked motorcycles, pass a bus",
+    "llm_description": "场景scene-0127位于singapore-onenorth地图，包含6个路口、0个人行横道、0个交通灯、17条车道。场景复杂度为complex，轨迹长度83米。交通状况：Enter car park, jaywalker, parked motorcycles, pass a bus"
+  },
+  {
+    "scene_id": "scene-0128",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 4,
+      "num_ped_crossings": 1,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 12,
+      "total_lanes": 13,
+      "lane_types": {
+        "CAR": 13
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Parking lot, parked scooters, parked cars, ped, cross crosswalk, bump, parked bicycle",
+    "trajectory_length_m": 119.41093226127906,
+    "num_frames": 40,
+    "tags": [
+      "parking_lot",
+      "has_pedestrian",
+      "has_cyclist"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 4个路口, 1个人行横道, 12个停车区, 13条车道 | 场景复杂度: moderate | 轨迹长度: 119.4米 | 交通状况: Parking lot, parked scooters, parked cars, ped, cross crosswalk, bump, parked bicycle",
+    "llm_description": "场景scene-0128位于singapore-onenorth地图，包含4个路口、1个人行横道、0个交通灯、13条车道。场景复杂度为moderate，轨迹长度119米。交通状况：Parking lot, parked scooters, parked cars, ped, cross crosswalk, bump, parked bicycle"
+  },
+  {
+    "scene_id": "scene-0129",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 3,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 25,
+      "total_lanes": 12,
+      "lane_types": {
+        "CAR": 12
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Parking lot, cross crosswalk, go over bump, construction, peds, scooter on main road",
+    "trajectory_length_m": 108.19598372392771,
+    "num_frames": 40,
+    "tags": [
+      "parking_lot",
+      "construction",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 5个路口, 3个人行横道, 25个停车区, 12条车道 | 场景复杂度: complex | 轨迹长度: 108.2米 | 交通状况: Parking lot, cross crosswalk, go over bump, construction, peds, scooter on main road",
+    "llm_description": "场景scene-0129位于singapore-onenorth地图，包含5个路口、3个人行横道、0个交通灯、12条车道。场景复杂度为complex，轨迹长度108米。交通状况：Parking lot, cross crosswalk, go over bump, construction, peds, scooter on main road"
+  },
+  {
+    "scene_id": "scene-0130",
+    "location": "singapore-onenorth",
+    "static_environment": {
+      "num_intersections": 4,
+      "num_ped_crossings": 3,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 21,
+      "total_lanes": 4,
+      "lane_types": {
+        "CAR": 4
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Peds crossing at crosswalk, drive along parked cars, ped, workers kneeling",
+    "trajectory_length_m": 58.12488496484671,
+    "num_frames": 40,
+    "tags": [
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: singapore-onenorth | 道路结构: 4个路口, 3个人行横道, 21个停车区, 4条车道 | 场景复杂度: moderate | 轨迹长度: 58.1米 | 交通状况: Peds crossing at crosswalk, drive along parked cars, ped, workers kneeling",
+    "llm_description": "场景scene-0130位于singapore-onenorth地图，包含4个路口、3个人行横道、0个交通灯、4条车道。场景复杂度为moderate，轨迹长度58米。交通状况：Peds crossing at crosswalk, drive along parked cars, ped, workers kneeling"
+  },
+  {
+    "scene_id": "scene-0167",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 10,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 7,
+      "total_lanes": 15,
+      "lane_types": {
+        "CAR": 15
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Pass parked trucks, sitting pedestrians, turn right",
+    "trajectory_length_m": 174.77678630106007,
+    "num_frames": 40,
+    "tags": [
+      "turn_right",
+      "has_pedestrian",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 5个路口, 10个人行横道, 7个停车区, 15条车道 | 场景复杂度: complex | 轨迹长度: 174.8米 | 交通状况: Pass parked trucks, sitting pedestrians, turn right",
+    "llm_description": "场景scene-0167位于boston-seaport地图，包含5个路口、10个人行横道、0个交通灯、15条车道。场景复杂度为complex，轨迹长度175米。交通状况：Pass parked trucks, sitting pedestrians, turn right"
+  },
+  {
+    "scene_id": "scene-0520",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 7,
+      "num_ped_crossings": 7,
+      "num_traffic_lights": 17,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 6,
+      "total_lanes": 24,
+      "lane_types": {
+        "CAR": 24
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Pedestrian, parked vehicles",
+    "trajectory_length_m": 151.39003109571672,
+    "num_frames": 41,
+    "tags": [
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 7个路口, 7个人行横道, 17个交通灯, 6个停车区, 24条车道 | 场景复杂度: complex | 轨迹长度: 151.4米 | 交通状况: Pedestrian, parked vehicles",
+    "llm_description": "场景scene-0520位于boston-seaport地图，包含7个路口、7个人行横道、17个交通灯、24条车道。场景复杂度为complex，轨迹长度151米。交通状况：Pedestrian, parked vehicles"
+  },
+  {
+    "scene_id": "scene-0554",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 9,
+      "num_traffic_lights": 16,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 0,
+      "total_lanes": 7,
+      "lane_types": {
+        "CAR": 7
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Wait at intersection, ped crossing, ped with stroller, cyclist, barriers",
+    "trajectory_length_m": 0.0001773101096046934,
+    "num_frames": 41,
+    "tags": [
+      "intersection",
+      "waiting",
+      "has_pedestrian",
+      "has_cyclist"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 3个路口, 9个人行横道, 16个交通灯, 7条车道 | 场景复杂度: moderate | 轨迹长度: 0.0米 | 交通状况: Wait at intersection, ped crossing, ped with stroller, cyclist, barriers",
+    "llm_description": "场景scene-0554位于boston-seaport地图，包含3个路口、9个人行横道、16个交通灯、7条车道。场景复杂度为moderate，轨迹长度0米。交通状况：Wait at intersection, ped crossing, ped with stroller, cyclist, barriers"
+  },
+  {
+    "scene_id": "scene-0555",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 9,
+      "num_traffic_lights": 16,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 2,
+      "total_lanes": 17,
+      "lane_types": {
+        "CAR": 17
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Cross intersection, construction, big truck",
+    "trajectory_length_m": 81.84940476976804,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "construction",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 5个路口, 9个人行横道, 16个交通灯, 2个停车区, 17条车道 | 场景复杂度: complex | 轨迹长度: 81.8米 | 交通状况: Cross intersection, construction, big truck",
+    "llm_description": "场景scene-0555位于boston-seaport地图，包含5个路口、9个人行横道、16个交通灯、17条车道。场景复杂度为complex，轨迹长度82米。交通状况：Cross intersection, construction, big truck"
+  },
+  {
+    "scene_id": "scene-0556",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 5,
+      "num_traffic_lights": 9,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 2,
+      "total_lanes": 15,
+      "lane_types": {
+        "CAR": 15
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Turn left, oncoming vehicle, pedestrian, parked truck, passengers exiting car",
+    "trajectory_length_m": 59.33831710563074,
+    "num_frames": 40,
+    "tags": [
+      "turn_left",
+      "has_pedestrian",
+      "has_truck"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 3个路口, 5个人行横道, 9个交通灯, 2个停车区, 15条车道 | 场景复杂度: moderate | 轨迹长度: 59.3米 | 交通状况: Turn left, oncoming vehicle, pedestrian, parked truck, passengers exiting car",
+    "llm_description": "场景scene-0556位于boston-seaport地图，包含3个路口、5个人行横道、9个交通灯、15条车道。场景复杂度为moderate，轨迹长度59米。交通状况：Turn left, oncoming vehicle, pedestrian, parked truck, passengers exiting car"
+  },
+  {
+    "scene_id": "scene-0557",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 5,
+      "num_traffic_lights": 9,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 1,
+      "total_lanes": 14,
+      "lane_types": {
+        "CAR": 14
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Parked cars, pedestrian, stopped at intersection, oncoming vehicle",
+    "trajectory_length_m": 44.74457553977329,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 3个路口, 5个人行横道, 9个交通灯, 1个停车区, 14条车道 | 场景复杂度: moderate | 轨迹长度: 44.7米 | 交通状况: Parked cars, pedestrian, stopped at intersection, oncoming vehicle",
+    "llm_description": "场景scene-0557位于boston-seaport地图，包含3个路口、5个人行横道、9个交通灯、14条车道。场景复杂度为moderate，轨迹长度45米。交通状况：Parked cars, pedestrian, stopped at intersection, oncoming vehicle"
+  },
+  {
+    "scene_id": "scene-0563",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 6,
+      "num_traffic_lights": 6,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 2,
+      "total_lanes": 14,
+      "lane_types": {
+        "CAR": 14
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Change lane and stop, slight traffic congestion due to traffic light, ped on overpass, parked cars, cyclist",
+    "trajectory_length_m": 19.65757804785026,
+    "num_frames": 40,
+    "tags": [
+      "lane_change",
+      "has_pedestrian",
+      "has_cyclist"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 5个路口, 6个人行横道, 6个交通灯, 2个停车区, 14条车道 | 场景复杂度: complex | 轨迹长度: 19.7米 | 交通状况: Change lane and stop, slight traffic congestion due to traffic light, ped on overpass, parked cars, cyclist",
+    "llm_description": "场景scene-0563位于boston-seaport地图，包含5个路口、6个人行横道、6个交通灯、14条车道。场景复杂度为complex，轨迹长度20米。交通状况：Change lane and stop, slight traffic congestion due to traffic light, ped on overpass, parked cars, cyclist"
+  },
+  {
+    "scene_id": "scene-0564",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 3,
+      "num_ped_crossings": 6,
+      "num_traffic_lights": 13,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 2,
+      "total_lanes": 21,
+      "lane_types": {
+        "CAR": 21
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Parked car, pedestrian, turning right, construction zone",
+    "trajectory_length_m": 33.55523427003119,
+    "num_frames": 40,
+    "tags": [
+      "construction",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 3个路口, 6个人行横道, 13个交通灯, 2个停车区, 21条车道 | 场景复杂度: moderate | 轨迹长度: 33.6米 | 交通状况: Parked car, pedestrian, turning right, construction zone",
+    "llm_description": "场景scene-0564位于boston-seaport地图，包含3个路口、6个人行横道、13个交通灯、21条车道。场景复杂度为moderate，轨迹长度34米。交通状况：Parked car, pedestrian, turning right, construction zone"
+  },
+  {
+    "scene_id": "scene-0565",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 5,
+      "num_ped_crossings": 8,
+      "num_traffic_lights": 19,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 2,
+      "total_lanes": 22,
+      "lane_types": {
+        "CAR": 22
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Turning right, pedestrian with suitcase, pedestrian, construction zone, parked car",
+    "trajectory_length_m": 83.44844248294137,
+    "num_frames": 40,
+    "tags": [
+      "construction",
+      "has_pedestrian"
+    ],
+    "difficulty": "medium",
+    "full_description": "地图位置: boston-seaport | 道路结构: 5个路口, 8个人行横道, 19个交通灯, 2个停车区, 22条车道 | 场景复杂度: complex | 轨迹长度: 83.4米 | 交通状况: Turning right, pedestrian with suitcase, pedestrian, construction zone, parked car",
+    "llm_description": "场景scene-0565位于boston-seaport地图，包含5个路口、8个人行横道、19个交通灯、22条车道。场景复杂度为complex，轨迹长度83米。交通状况：Turning right, pedestrian with suitcase, pedestrian, construction zone, parked car"
+  },
+  {
+    "scene_id": "scene-0625",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 4,
+      "num_ped_crossings": 11,
+      "num_traffic_lights": 7,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 8,
+      "total_lanes": 24,
+      "lane_types": {
+        "CAR": 24
+      },
+      "complexity": "moderate"
+    },
+    "traffic_situation": "Rain, peds, construction",
+    "trajectory_length_m": 124.19788370450966,
+    "num_frames": 40,
+    "tags": [
+      "construction",
+      "has_pedestrian",
+      "rainy"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: boston-seaport | 道路结构: 4个路口, 11个人行横道, 7个交通灯, 8个停车区, 24条车道 | 场景复杂度: moderate | 轨迹长度: 124.2米 | 交通状况: Rain, peds, construction",
+    "llm_description": "场景scene-0625位于boston-seaport地图，包含4个路口、11个人行横道、7个交通灯、24条车道。场景复杂度为moderate，轨迹长度124米。交通状况：Rain, peds, construction"
+  },
+  {
+    "scene_id": "scene-0626",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 9,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 5,
+      "total_lanes": 15,
+      "lane_types": {
+        "CAR": 15
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Rain, construction, bendy bus, roundabout",
+    "trajectory_length_m": 92.73791890203202,
+    "num_frames": 40,
+    "tags": [
+      "roundabout",
+      "construction",
+      "has_bus",
+      "rainy"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: boston-seaport | 道路结构: 6个路口, 9个人行横道, 5个停车区, 15条车道 | 场景复杂度: complex | 轨迹长度: 92.7米 | 交通状况: Rain, construction, bendy bus, roundabout",
+    "llm_description": "场景scene-0626位于boston-seaport地图，包含6个路口、9个人行横道、0个交通灯、15条车道。场景复杂度为complex，轨迹长度93米。交通状况：Rain, construction, bendy bus, roundabout"
+  },
+  {
+    "scene_id": "scene-0636",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 7,
+      "num_ped_crossings": 3,
+      "num_traffic_lights": 0,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 2,
+      "total_lanes": 11,
+      "lane_types": {
+        "CAR": 11
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Rain, turn right, parked trucks",
+    "trajectory_length_m": 87.06327404332824,
+    "num_frames": 40,
+    "tags": [
+      "turn_right",
+      "has_truck",
+      "rainy"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: boston-seaport | 道路结构: 7个路口, 3个人行横道, 2个停车区, 11条车道 | 场景复杂度: complex | 轨迹长度: 87.1米 | 交通状况: Rain, turn right, parked trucks",
+    "llm_description": "场景scene-0636位于boston-seaport地图，包含7个路口、3个人行横道、0个交通灯、11条车道。场景复杂度为complex，轨迹长度87米。交通状况：Rain, turn right, parked trucks"
+  },
+  {
+    "scene_id": "scene-0637",
+    "location": "boston-seaport",
+    "static_environment": {
+      "num_intersections": 6,
+      "num_ped_crossings": 14,
+      "num_traffic_lights": 16,
+      "num_stop_lines": 0,
+      "num_carpark_areas": 7,
+      "total_lanes": 25,
+      "lane_types": {
+        "CAR": 25
+      },
+      "complexity": "complex"
+    },
+    "traffic_situation": "Rain, parked cars, peds, jaywalker, water reflections, parked bicycle, ped with umbrella, cross intersection",
+    "trajectory_length_m": 158.6799399910955,
+    "num_frames": 40,
+    "tags": [
+      "intersection",
+      "has_pedestrian",
+      "jaywalker",
+      "has_cyclist",
+      "rainy"
+    ],
+    "difficulty": "hard",
+    "full_description": "地图位置: boston-seaport | 道路结构: 6个路口, 14个人行横道, 16个交通灯, 7个停车区, 25条车道 | 场景复杂度: complex | 轨迹长度: 158.7米 | 交通状况: Rain, parked cars, peds, jaywalker, water reflections, parked bicycle, ped with umbrella, cross intersection",
+    "llm_description": "场景scene-0637位于boston-seaport地图，包含6个路口、14个人行横道、16个交通灯、25条车道。场景复杂度为complex，轨迹长度159米。交通状况：Rain, parked cars, peds, jaywalker, water reflections, parked bicycle, ped with umbrella, cross intersection"
+  }
+]

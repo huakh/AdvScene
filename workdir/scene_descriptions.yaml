@@ -1,0 +1,815 @@
+- scene_id: scene-0001
+  token: 73030fb67d3c46cfb5e590168088ae39
+  description: Construction, maneuver between several trucks
+  num_frames: 40
+  tags:
+  - construction
+  - has_truck
+  difficulty: medium
+  log_token: 6b6513e6c8384cec88775cae30b78c0e
+- scene_id: scene-0002
+  token: c3e0e9f6ee8d4170a3d22a6179f1ca3a
+  description: Intersection, peds, waiting vehicle, parked motorcycle at parking lot
+  num_frames: 40
+  tags:
+  - intersection
+  - parking_lot
+  - waiting
+  - has_pedestrian
+  - has_motorcycle
+  difficulty: medium
+  log_token: 6b6513e6c8384cec88775cae30b78c0e
+- scene_id: scene-0004
+  token: 25496f19ffd14bd088cb430bfc01a4d7
+  description: Random scene, arrive at intersection, cross intersection, jaywalkers
+  num_frames: 40
+  tags:
+  - intersection
+  - jaywalker
+  difficulty: hard
+  log_token: 47620afea3c443f6a761e885273cb531
+- scene_id: scene-0005
+  token: 6f5133fe62b240e797bac25aeff8b531
+  description: Overtaken by taxi, construction site
+  num_frames: 39
+  tags:
+  - construction
+  - overtaking
+  difficulty: medium
+  log_token: 47620afea3c443f6a761e885273cb531
+- scene_id: scene-0006
+  token: 7deb4760e2244f32b57f9d631b535b66
+  description: Sitting construction worker, parked bicycle, ped walking along road,
+    construction vehicle, worker sitting on back of van
+  num_frames: 40
+  tags:
+  - construction
+  - has_pedestrian
+  - has_cyclist
+  difficulty: medium
+  log_token: 47620afea3c443f6a761e885273cb531
+- scene_id: scene-0007
+  token: bc219c0fa63b43b4b9dddab47fce1fef
+  description: Van overtaking us, peds, jaywalker, bicycle rack, turn left
+  num_frames: 39
+  tags:
+  - turn_left
+  - has_pedestrian
+  - jaywalker
+  - has_cyclist
+  difficulty: hard
+  log_token: 47620afea3c443f6a761e885273cb531
+- scene_id: scene-0008
+  token: 9a61a88ed9094334a73aa93c08222110
+  description: Several moving pedestrians, parked cards and motorcycle
+  num_frames: 40
+  tags:
+  - has_pedestrian
+  - has_motorcycle
+  difficulty: medium
+  log_token: 47620afea3c443f6a761e885273cb531
+- scene_id: scene-0009
+  token: dd61533869aa48f2aaa7e8a6418bdbe6
+  description: Peds crossing, parked cars, garbage, peds waiting
+  num_frames: 40
+  tags:
+  - waiting
+  - has_pedestrian
+  difficulty: medium
+  log_token: 47620afea3c443f6a761e885273cb531
+- scene_id: scene-0011
+  token: c075fbdd97124beaba95bc5c25149f30
+  description: Turn left, pass trucks on both sides, construction workers, sleeping
+    construction workers, garbage, parked cars
+  num_frames: 40
+  tags:
+  - construction
+  - turn_left
+  - has_truck
+  difficulty: medium
+  log_token: 47620afea3c443f6a761e885273cb531
+- scene_id: scene-0019
+  token: de943e246dad4ad686de98008a634ecf
+  description: Turn left, waiting peds, turn left
+  num_frames: 40
+  tags:
+  - turn_left
+  - waiting
+  - has_pedestrian
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0020
+  token: 4d475873416a4860900f5af213e0027c
+  description: Turn right, walking peds, pedestrian in blind spot in couple of frames,
+    car park exit
+  num_frames: 39
+  tags:
+  - parking_lot
+  - turn_right
+  - has_pedestrian
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0021
+  token: 03ee880dd4e348f4b3407f0d073c7c70
+  description: Wait at intersection, jaywalkers, parking lot, parked bicycle, turn
+    right, construction, truck
+  num_frames: 40
+  tags:
+  - intersection
+  - parking_lot
+  - construction
+  - turn_right
+  - waiting
+  - jaywalker
+  - has_cyclist
+  - has_truck
+  difficulty: hard
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0022
+  token: 7e3a6bdd6c6f4c8fb018cff404974446
+  description: Barriers, construction, lane switch, turn left
+  num_frames: 40
+  tags:
+  - construction
+  - turn_left
+  - lane_change
+  difficulty: hard
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0023
+  token: d0880a386b6d434bb5cd13c134af7a3e
+  description: Overtake parked car, bus turning, motorcycle
+  num_frames: 40
+  tags:
+  - overtaking
+  - has_motorcycle
+  - has_bus
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0024
+  token: d7ebcbbd26d849b384c11bec8df28a9b
+  description: Intersection, peds in cafe, parked motorcycle, ped crossing
+  num_frames: 40
+  tags:
+  - intersection
+  - has_pedestrian
+  - has_motorcycle
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0025
+  token: 0c601ff2bf004fccafec366b08bf29e2
+  description: Ped crossing street in front of ego vehicle
+  num_frames: 40
+  tags:
+  - has_pedestrian
+  difficulty: easy
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0026
+  token: b79d940da8df43d09ee972c2414ffeca
+  description: Parked cars, peds on the roadside
+  num_frames: 39
+  tags:
+  - has_pedestrian
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0027
+  token: 1d4db80d13f342aba4881b38099bc4b7
+  description: Delivery motorcycle turns left, veh turn right
+  num_frames: 40
+  tags:
+  - turn_right
+  - has_motorcycle
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0028
+  token: 3a1850241080418b88dcee97c7d17ed7
+  description: Taxi parked on road, bicycle rack, many peds, many jaywalkers, parked
+    bicycles, ped exiting taxi, ped crossing traffic light, lane change, peds crossing
+    crosswalk
+  num_frames: 40
+  tags:
+  - lane_change
+  - has_pedestrian
+  - jaywalker
+  - has_cyclist
+  difficulty: hard
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0029
+  token: 6520b5f0d568414c973f791b30ee1548
+  description: Waiting, peds crossing intersection
+  num_frames: 40
+  tags:
+  - intersection
+  - waiting
+  - has_pedestrian
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0030
+  token: 82aef599650d462db73731b7ff40918b
+  description: Two parked motorcycles, overtake
+  num_frames: 40
+  tags:
+  - overtaking
+  - has_motorcycle
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0031
+  token: f444b757d7e2444c889da10f02b73491
+  description: Construction, workers sitting on grass, garbage
+  num_frames: 40
+  tags:
+  - construction
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0032
+  token: 9047b53fd41540649dce014a128cbe1b
+  description: Turn left, motorcycle driving, ped sitting
+  num_frames: 40
+  tags:
+  - turn_left
+  - has_pedestrian
+  - has_motorcycle
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0033
+  token: 6e81ee0f64274490a403bbd6482c2bf9
+  description: Low traffic, following bus
+  num_frames: 40
+  tags:
+  - following
+  - has_bus
+  difficulty: easy
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0034
+  token: bb73edb93a0a46c4be997c576e9beb61
+  description: No traffic, dead end street, overtake parked truck
+  num_frames: 39
+  tags:
+  - overtaking
+  - has_truck
+  difficulty: medium
+  log_token: bc41a49366734ebf978d6a71981537dc
+- scene_id: scene-0042
+  token: c6c092a66329470f836714f46b92d59b
+  description: Parked cars, many peds, parked bicycles, trash can, parking lots
+  num_frames: 41
+  tags:
+  - parking_lot
+  - has_pedestrian
+  - has_cyclist
+  difficulty: medium
+  log_token: d7fd2bb9696d43af901326664e42340b
+- scene_id: scene-0043
+  token: 70368a18644046f898ab836fc8a3c03f
+  description: Busy intersection, oncoming traffic, construction zone on the left
+  num_frames: 39
+  tags:
+  - intersection
+  - construction
+  - has_bus
+  difficulty: medium
+  log_token: d7fd2bb9696d43af901326664e42340b
+- scene_id: scene-0044
+  token: 8758419c03ab47a59ea6d6620176f3a3
+  description: Truck turns, parked cars, bump, bikes
+  num_frames: 40
+  tags:
+  - has_truck
+  difficulty: medium
+  log_token: d7fd2bb9696d43af901326664e42340b
+- scene_id: scene-0045
+  token: eac3102e4cc24d4b95532bcc711a902f
+  description: Full parking lot, peds, exiting from car park
+  num_frames: 39
+  tags:
+  - parking_lot
+  - has_pedestrian
+  difficulty: medium
+  log_token: f38ef5a1e9c941aabb2155768670b92a
+- scene_id: scene-0046
+  token: 798e8504b4364d378270333a349ef508
+  description: Busy intersection, ped crossing, waiting for traffic light, construction
+    zone on the left
+  num_frames: 39
+  tags:
+  - intersection
+  - construction
+  - waiting
+  - has_pedestrian
+  - has_bus
+  difficulty: hard
+  log_token: f38ef5a1e9c941aabb2155768670b92a
+- scene_id: scene-0047
+  token: 4047f251c21a475abb49518e0fa6fa9e
+  description: Construction workers close to road, vehicle turn out, cross intersection
+  num_frames: 40
+  tags:
+  - intersection
+  - construction
+  difficulty: medium
+  log_token: f38ef5a1e9c941aabb2155768670b92a
+- scene_id: scene-0048
+  token: cf550d9670274ac1a7f274fbacb39c48
+  description: Construction, narrow road, construction workers, heavy construction
+    vehicles, right turn
+  num_frames: 40
+  tags:
+  - construction
+  difficulty: medium
+  log_token: f38ef5a1e9c941aabb2155768670b92a
+- scene_id: scene-0049
+  token: 095d9b93b583425f910ae2afaf1d017d
+  description: Construction, barriers behind net, parked trucks, excavators, turn
+    left
+  num_frames: 39
+  tags:
+  - construction
+  - turn_left
+  - has_truck
+  difficulty: medium
+  log_token: f38ef5a1e9c941aabb2155768670b92a
+- scene_id: scene-0050
+  token: 9a81caa3d5134d7f87ee4786ccef68f7
+  description: Narrow street, seveal peds, shadows, turn left, parked motorcycle
+  num_frames: 39
+  tags:
+  - turn_left
+  - has_pedestrian
+  - has_motorcycle
+  difficulty: medium
+  log_token: f38ef5a1e9c941aabb2155768670b92a
+- scene_id: scene-0052
+  token: 37b32e4e8cf846679b2c0cb342dbd4aa
+  description: Oncoming car in the same lane, overtake parked car, turn left
+  num_frames: 40
+  tags:
+  - turn_left
+  - overtaking
+  difficulty: medium
+  log_token: f38ef5a1e9c941aabb2155768670b92a
+- scene_id: scene-0053
+  token: 6d4b2bd795ae4c66900ad98ccd2371a6
+  description: Cross intersection in group of cars, peds, bike rack
+  num_frames: 39
+  tags:
+  - intersection
+  - has_pedestrian
+  difficulty: medium
+  log_token: f38ef5a1e9c941aabb2155768670b92a
+- scene_id: scene-0054
+  token: 8b43539a55374b6c8ed60c95a42d63a2
+  description: Turn left, many parked heavy trucks, workers
+  num_frames: 39
+  tags:
+  - turn_left
+  - has_truck
+  difficulty: medium
+  log_token: f38ef5a1e9c941aabb2155768670b92a
+- scene_id: scene-0055
+  token: 446af4b1d7da4735a607bc3e45c2e0b3
+  description: Bus stop left, parked cars right, oncoming bus
+  num_frames: 40
+  tags:
+  - has_bus
+  difficulty: medium
+  log_token: 7e25a2c8ea1f41c5b0da1e69ecfa71a2
+- scene_id: scene-0056
+  token: 83773bcf46ac486383529098de0542dd
+  description: Peds, nature, construction, trash can, parked truck, turn right
+  num_frames: 41
+  tags:
+  - construction
+  - turn_right
+  - has_pedestrian
+  - has_truck
+  difficulty: hard
+  log_token: 7e25a2c8ea1f41c5b0da1e69ecfa71a2
+- scene_id: scene-0057
+  token: 433a14f8dcf5457fb2c4def5c749122a
+  description: Jaywalkers, parked bike and scooter, parked car on the main road
+  num_frames: 39
+  tags:
+  - jaywalker
+  difficulty: medium
+  log_token: 7e25a2c8ea1f41c5b0da1e69ecfa71a2
+- scene_id: scene-0058
+  token: 9a1188aba4bf458c8220818a6c0be55a
+  description: Construction, strange cleaning vehicle parked on our lane
+  num_frames: 39
+  tags:
+  - construction
+  difficulty: medium
+  log_token: 7e25a2c8ea1f41c5b0da1e69ecfa71a2
+- scene_id: scene-0059
+  token: dcd5bc29543747e28ef02816dd458290
+  description: Wait at intersection, bike on sidewalk, worker blowing leaves
+  num_frames: 41
+  tags:
+  - intersection
+  - waiting
+  difficulty: medium
+  log_token: 7e25a2c8ea1f41c5b0da1e69ecfa71a2
+- scene_id: scene-0060
+  token: bb028034cb474e3da8953f83752a70a9
+  description: Wait at intersection, bike on sidewalk, worker blowing leaves, bicycle
+    crossing
+  num_frames: 40
+  tags:
+  - intersection
+  - waiting
+  - has_cyclist
+  difficulty: medium
+  log_token: 7e25a2c8ea1f41c5b0da1e69ecfa71a2
+- scene_id: scene-0061
+  token: cc8c0bf57f984915a77078b10eb33198
+  description: Parked truck, construction, intersection, turn left, following a van
+  num_frames: 39
+  tags:
+  - intersection
+  - construction
+  - turn_left
+  - following
+  - has_truck
+  difficulty: hard
+  log_token: 7e25a2c8ea1f41c5b0da1e69ecfa71a2
+- scene_id: scene-0063
+  token: a8819942e8bb43b6a832c56dfb78cfc6
+  description: Exit passage, parking lot, flag, trucks, wait at intersection
+  num_frames: 39
+  tags:
+  - intersection
+  - parking_lot
+  - waiting
+  - has_truck
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0065
+  token: 59530445fcc04c2090bfaf63f342f794
+  description: Wait at intersection, truck, peds, turn right, parking lot
+  num_frames: 40
+  tags:
+  - intersection
+  - parking_lot
+  - turn_right
+  - waiting
+  - has_pedestrian
+  - has_truck
+  difficulty: hard
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0066
+  token: 30e77a3561ce4f1bb4fd90e322ea29d7
+  description: Parking lots, parked truck, construction, congestion, worker directing
+    traffic, passing cars
+  num_frames: 39
+  tags:
+  - parking_lot
+  - construction
+  - has_truck
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0067
+  token: cb0cd06a1dd84271968466d7b65e48f8
+  description: Exit construction, ped on crosswalk, construction workers, parking
+    lot
+  num_frames: 40
+  tags:
+  - parking_lot
+  - construction
+  - has_pedestrian
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0068
+  token: b0b26c1e5a1140e69598422f12ae1dc0
+  description: Two turning trucks, wait, turn left
+  num_frames: 39
+  tags:
+  - turn_left
+  - waiting
+  - has_truck
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0069
+  token: a5d7cc4bf3404cccb89932d94ccb9da6
+  description: Turn left, peds near parked bus, bird
+  num_frames: 40
+  tags:
+  - turn_left
+  - has_pedestrian
+  - has_bus
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0070
+  token: c0cb50847c3949a0b4baf2e200ac897c
+  description: Peds, ped with bag, bus stop, parking lot, turn right, follow cyclist,
+    trailers, turn left
+  num_frames: 40
+  tags:
+  - parking_lot
+  - turn_left
+  - turn_right
+  - following
+  - has_pedestrian
+  - has_cyclist
+  - has_bus
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0072
+  token: fbf27198b3424e28ab1de2a12eb3dc4a
+  description: Wait at intersection, running ped
+  num_frames: 40
+  tags:
+  - intersection
+  - waiting
+  - has_pedestrian
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0073
+  token: 5557f4edc1464442812293e2ea90a586
+  description: Parked scooter, flock of pigeons, person sitting on top of bench, two
+    trucks passing, turn right
+  num_frames: 40
+  tags:
+  - turn_right
+  - has_truck
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0074
+  token: 78c5f7d7b547483c906d8524a8c3190f
+  description: Wait at intersection, turn left, bike rack, parked cars, peds
+  num_frames: 40
+  tags:
+  - intersection
+  - turn_left
+  - waiting
+  - has_pedestrian
+  difficulty: hard
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0075
+  token: 01c3f5e39956402da3e37845632fadca
+  description: Parked cars, oncoming semi, two oncoming bikes, parked motorcycle,
+    bike rack
+  num_frames: 39
+  tags:
+  - has_motorcycle
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0076
+  token: e9a94a93c36a4adb831eb67ec8bdf289
+  description: Turn right, follow cyclist, turn right
+  num_frames: 40
+  tags:
+  - turn_right
+  - following
+  - has_cyclist
+  difficulty: medium
+  log_token: 7a0fde44c3504eaeb18f9ad83bed65bc
+- scene_id: scene-0120
+  token: a1ca2ba59ac9452fb3da60019bf32c71
+  description: Parked motorcycles, parking lot, wait at intersection, truck, ped very
+    close to ego-vehicle
+  num_frames: 40
+  tags:
+  - intersection
+  - parking_lot
+  - waiting
+  - has_pedestrian
+  - has_motorcycle
+  - has_truck
+  difficulty: medium
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0121
+  token: ce2d6bdc33084dc1a2780f41f6740e06
+  description: Peds, follow motorcycle, motorcycle turns right
+  num_frames: 40
+  tags:
+  - following
+  - has_pedestrian
+  - has_motorcycle
+  difficulty: medium
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0122
+  token: e6cb595f6df44b3999db28c65f2244ac
+  description: Fast motorcycle on street ahead, stop, parked bicycles, turn right
+  num_frames: 39
+  tags:
+  - turn_right
+  - has_cyclist
+  - has_motorcycle
+  difficulty: medium
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0123
+  token: cb3ef7b7ef124983b336c781f134cdfb
+  description: Monument, truck, peds, turn left, downhill
+  num_frames: 40
+  tags:
+  - turn_left
+  - has_pedestrian
+  - has_truck
+  difficulty: medium
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0124
+  token: bed8426a524d45afab05b19cf02386b2
+  description: Many peds, parked buses, parked cars
+  num_frames: 40
+  tags:
+  - has_pedestrian
+  - has_bus
+  difficulty: medium
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0125
+  token: 36fbee38a28543ea9e27a67d64e1dee4
+  description: Many parked cars, animal, many peds, wait at intersection
+  num_frames: 40
+  tags:
+  - intersection
+  - waiting
+  - has_pedestrian
+  difficulty: medium
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0126
+  token: 00590cbfa24a430a8c274b51e1c71231
+  description: Delayed left turn, jaywalker, parking lot, bus stops, parked bicycle,
+    truck, turn right
+  num_frames: 40
+  tags:
+  - parking_lot
+  - turn_right
+  - jaywalker
+  - has_cyclist
+  - has_truck
+  - has_bus
+  difficulty: hard
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0127
+  token: 52b30ecd104a4f4eab6f8f5684a73e56
+  description: Enter car park, jaywalker, parked motorcycles, pass a bus
+  num_frames: 40
+  tags:
+  - parking_lot
+  - jaywalker
+  - has_motorcycle
+  - has_bus
+  difficulty: medium
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0128
+  token: 5c9bd7ead37e4aa9989f7909f3a78baa
+  description: Parking lot, parked scooters, parked cars, ped, cross crosswalk, bump,
+    parked bicycle
+  num_frames: 40
+  tags:
+  - parking_lot
+  - has_pedestrian
+  - has_cyclist
+  difficulty: medium
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0129
+  token: ef5f216134a94e308697ab4c75402a20
+  description: Parking lot, cross crosswalk, go over bump, construction, peds, scooter
+    on main road
+  num_frames: 40
+  tags:
+  - parking_lot
+  - construction
+  - has_pedestrian
+  difficulty: medium
+  log_token: 34d0574ea8f340179c82162c6ac069bc
+- scene_id: scene-0130
+  token: dc6235e2281943548084c484cb38b876
+  description: Peds crossing at crosswalk, drive along parked cars, ped, workers kneeling
+  num_frames: 40
+  tags:
+  - has_pedestrian
+  difficulty: medium
+  log_token: 343d984344e440c7952d1e403b572b2a
+- scene_id: scene-0167
+  token: 448cf480b0b8400a86881d28c2c5f734
+  description: Pass parked trucks, sitting pedestrians, turn right
+  num_frames: 40
+  tags:
+  - turn_right
+  - has_pedestrian
+  - has_truck
+  difficulty: medium
+  log_token: b05f285d53744542a3413476d6dd9270
+- scene_id: scene-0520
+  token: 26a6b03c8e2f4e6692f174a7074e54ff
+  description: Pedestrian, parked vehicles
+  num_frames: 41
+  tags:
+  - has_pedestrian
+  difficulty: medium
+  log_token: ca6d14b008ed4e0bb6b1eaaedadbd6c1
+- scene_id: scene-0554
+  token: f2541977a00a448db9b46a32187d9059
+  description: Wait at intersection, ped crossing, ped with stroller, cyclist, barriers
+  num_frames: 41
+  tags:
+  - intersection
+  - waiting
+  - has_pedestrian
+  - has_cyclist
+  difficulty: medium
+  log_token: 881dd2f8aaec49b681eb54be5bf3b3e2
+- scene_id: scene-0555
+  token: 3363f396bb43405fbdd17d65dc123d4e
+  description: Cross intersection, construction, big truck
+  num_frames: 40
+  tags:
+  - intersection
+  - construction
+  - has_truck
+  difficulty: medium
+  log_token: 881dd2f8aaec49b681eb54be5bf3b3e2
+- scene_id: scene-0556
+  token: b94fbf78579f4ff5ab5dbd897d5e3199
+  description: Turn left, oncoming vehicle, pedestrian, parked truck, passengers exiting
+    car
+  num_frames: 40
+  tags:
+  - turn_left
+  - has_pedestrian
+  - has_truck
+  difficulty: medium
+  log_token: 0d68b81100a640129a185cca5aa1edd7
+- scene_id: scene-0557
+  token: 3f90afe9f7dc49399347ae1626502aed
+  description: Parked cars, pedestrian, stopped at intersection, oncoming vehicle
+  num_frames: 40
+  tags:
+  - intersection
+  - has_pedestrian
+  difficulty: medium
+  log_token: 0d68b81100a640129a185cca5aa1edd7
+- scene_id: scene-0563
+  token: 8e3364691ee94c698458e0913a29af78
+  description: Change lane and stop, slight traffic congestion due to traffic light,
+    ped on overpass, parked cars, cyclist
+  num_frames: 40
+  tags:
+  - lane_change
+  - has_pedestrian
+  - has_cyclist
+  difficulty: medium
+  log_token: 0d68b81100a640129a185cca5aa1edd7
+- scene_id: scene-0564
+  token: 84e056bd8e994362a37cba45c0f75558
+  description: Parked car, pedestrian, turning right, construction zone
+  num_frames: 40
+  tags:
+  - construction
+  - has_pedestrian
+  difficulty: medium
+  log_token: 0d68b81100a640129a185cca5aa1edd7
+- scene_id: scene-0565
+  token: 54f56f80350b4c07af598ee87cf3886a
+  description: Turning right, pedestrian with suitcase, pedestrian, construction zone,
+    parked car
+  num_frames: 40
+  tags:
+  - construction
+  - has_pedestrian
+  difficulty: medium
+  log_token: 0d68b81100a640129a185cca5aa1edd7
+- scene_id: scene-0625
+  token: 0ac05652a4c44374998be876ba5cd6fd
+  description: Rain, peds, construction
+  num_frames: 40
+  tags:
+  - construction
+  - has_pedestrian
+  - rainy
+  difficulty: hard
+  log_token: 01ebe4444f624b4699ec6bf58837b153
+- scene_id: scene-0626
+  token: 3ada261efee347cba2e7557794f1aec8
+  description: Rain, construction, bendy bus, roundabout
+  num_frames: 40
+  tags:
+  - roundabout
+  - construction
+  - has_bus
+  - rainy
+  difficulty: hard
+  log_token: 01ebe4444f624b4699ec6bf58837b153
+- scene_id: scene-0636
+  token: 19d97841d6f64eba9f6eb9b6e8c257dc
+  description: Rain, turn right, parked trucks
+  num_frames: 40
+  tags:
+  - turn_right
+  - has_truck
+  - rainy
+  difficulty: hard
+  log_token: 01ebe4444f624b4699ec6bf58837b153
+- scene_id: scene-0637
+  token: 3045ed93c2534ec2a5cabea89b186bd9
+  description: Rain, parked cars, peds, jaywalker, water reflections, parked bicycle,
+    ped with umbrella, cross intersection
+  num_frames: 40
+  tags:
+  - intersection
+  - has_pedestrian
+  - jaywalker
+  - has_cyclist
+  - rainy
+  difficulty: hard
+  log_token: 01ebe4444f624b4699ec6bf58837b153

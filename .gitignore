@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.pixi/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.nfs*
+Thumbs.db
+
+# Data & outputs (large files)
+data/
+outputs/
+logs/
+tmp/
+.cache/
+
+# Large dependency directories
+ASAP/
+ad_clients/
+assets/
+eval_render/
+gaussian_renderer/
+gui/
+sim/
+submodules/
+utils/
+hugsim_deps/
+scene/
+
+# Workdir large outputs
+workdir/multirun/
+workdir/replay/
+workdir/result/
+
+# Slurm
+slurm_logs/
+*.out
+
+# Misc
+*.pth
+*.ckpt
+*.pkl
+*.npy
+*.npz
